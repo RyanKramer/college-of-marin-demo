@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>College of Marin — Redesign Concept Prototype | Marin Community College District</title>
+  <meta name="description" content="Illustrative WCAG 2.1 AA website redesign concept prototype for Marin Community College District (College of Marin), prepared by DynamicDuo LLC for RFP MCCD27-DWPS-02." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
+
+  <!-- Prototype Disclosure & Utility Bar -->
+  <div class="prototype-bar" role="region" aria-label="Prototype notice and language selector">
+    <div class="container prototype-bar-inner">
+      <p class="prototype-notice">
+        <span class="proto-badge" data-i18n="protoBadge">CONCEPT PROTOTYPE</span>
+        <span data-i18n="protoText">Illustrative redesign concept prepared by DynamicDuo LLC for RFP MCCD27-DWPS-02 — not the official College of Marin website.</span>
+      </p>
+      <div class="utility-controls">
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">Español</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="College of Marin Concept Home">
+        <span class="brand-seal" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="8" fill="#1B4332"/>
+            <path d="M20 7L12 19H17L11 28H29L23 19H28L20 7Z" fill="#D8E8DF"/>
+            <rect x="18.5" y="28" width="3" height="5" fill="#E3B36C"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">College of Marin</span>
+          <span class="brand-sub" data-i18n="brandSub">Marin Community College District · Est. 1926</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" id="nav-toggle-btn">
+        <span class="sr-only" data-i18n="menuLabel">Toggle navigation menu</span>
+        <span aria-hidden="true" class="nav-toggle-icon"></span>
+        <span class="nav-toggle-text" data-i18n="menuText">Menu</span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#pathways" data-i18n="navPathways">Student Pathways</a></li>
+          <li><a href="#programs" data-i18n="navPrograms">Programs &amp; Degrees</a></li>
+          <li><a href="#campuses" data-i18n="navCampuses">Campuses</a></li>
+          <li><a href="#calendar" data-i18n="navCalendar">Events &amp; Calendar</a></li>
+          <li><a href="#request-info" class="nav-cta" data-i18n="navApply">Request Info</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section id="top" class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">CENTENNIAL YEAR · 1926–2026 · DREAM. LEARN. ACHIEVE.</p>
+          <h1 id="hero-heading" data-i18n="heroHeading">A century of opportunity in the heart of Marin County.</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Transfer to UC and CSU campuses, launch a high-demand career in healthcare or technology, or build foundational skills across our Kentfield, Indian Valley, and online programs.
+          </p>
+          <div class="hero-actions">
+            <a href="#programs" class="btn btn-primary" data-i18n="heroCtaPrimary">Explore Programs &amp; Degrees</a>
+            <a href="#pathways" class="btn btn-secondary" data-i18n="heroCtaSecondary">Start Your Application</a>
+          </div>
+          <dl class="hero-stats" aria-label="College of Marin key facts">
+            <div>
+              <dt data-i18n="stat1Label">Credit Students</dt>
+              <dd>7,100+</dd>
+            </div>
+            <div>
+              <dt data-i18n="stat2Label">Degrees &amp; Certificates</dt>
+              <dd>80+</dd>
+            </div>
+            <div>
+              <dt data-i18n="stat3Label">Campuses</dt>
+              <dd data-i18n="stat3Val">Kentfield &amp; Novato</dd>
+            </div>
+            <div>
+              <dt data-i18n="stat4Label">CA Resident Tuition</dt>
+              <dd>$46 / unit</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-visual" aria-label="Featured campus highlight">
+          <div class="campus-art-card">
+            <div class="campus-art-header">
+              <span class="pill-light" data-i18n="artPill">Spring &amp; Summer 2027 Enrollment</span>
+              <span class="pill-outline" data-i18n="artStatus">Open Registration</span>
+            </div>
+            <svg class="redwood-illustration" viewBox="0 0 480 230" role="img" aria-label="Stylized illustration of Mount Tamalpais coastal ridgeline, redwood trees, and College of Marin campus architecture">
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#E6EFEA"/>
+                  <stop offset="100%" stop-color="#F7F5F0"/>
+                </linearGradient>
+                <linearGradient id="ridgeGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#2D5A46"/>
+                  <stop offset="100%" stop-color="#1B4332"/>
+                </linearGradient>
+              </defs>
+              <rect width="480" height="230" rx="10" fill="url(#skyGrad)"/>
+              <circle cx="385" cy="56" r="26" fill="#E9C78F" opacity="0.85"/>
+              <path d="M0 165 Q95 95 190 132 T375 108 L480 142 L480 230 L0 230 Z" fill="#C7D9CE"/>
+              <path d="M0 185 Q130 120 250 156 T480 145 L480 230 L0 230 Z" fill="url(#ridgeGrad)"/>
+              <!-- Redwood silhouettes -->
+              <path d="M58 122 L40 166 H51 L35 202 H81 L65 166 H76 Z" fill="#122E22"/>
+              <path d="M100 136 L86 172 H95 L82 204 H118 L105 172 H114 Z" fill="#163829"/>
+              <path d="M412 118 L394 164 H405 L388 202 H436 L419 164 H430 Z" fill="#122E22"/>
+              <!-- Modern civic academic hall -->
+              <rect x="165" y="156" width="150" height="52" rx="3" fill="#F7F5F0" stroke="#0F2233" stroke-width="2"/>
+              <rect x="155" y="148" width="170" height="10" rx="2" fill="#0F2233"/>
+              <rect x="182" y="168" width="22" height="24" fill="#2D5A46"/>
+              <rect x="214" y="168" width="22" height="24" fill="#2D5A46"/>
+              <rect x="246" y="168" width="22" height="24" fill="#2D5A46"/>
+              <rect x="278" y="168" width="22" height="24" fill="#2D5A46"/>
+              <rect x="228" y="196" width="24" height="12" fill="#8C5319"/>
+            </svg>
+            <div class="campus-art-body">
+              <h2 data-i18n="artTitle">Two Campuses. One Unified Student Experience.</h2>
+              <p data-i18n="artDesc">
+                This redesign unifies academic programs, enrollment checklists, bilingual resources, and campus calendars into one accessible WCAG 2.1 AA experience — replacing fragmented subdomain navigation.
+              </p>
+              <ul class="art-highlights">
+                <li data-i18n="artItem1">WCAG 2.1 AA &amp; DOJ Title II compliant by design</li>
+                <li data-i18n="artItem2">Bilingual English / Español pathways for Marin families</li>
+                <li data-i18n="artItem3">Department-friendly Drupal 10/11 editorial workflows</li>
+              </ul>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Quick Student & Prospective Student Pathways -->
+    <section id="pathways" class="section section-surface" aria-labelledby="pathways-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="pathwaysKicker">GET STARTED</p>
+          <h2 id="pathways-heading" data-i18n="pathwaysHeading">Quick Student &amp; Prospective Student Pathways</h2>
+          <p class="section-intro" data-i18n="pathwaysIntro">
+            Select a pathway below to view step-by-step checklists, office hours, and key deadlines for Kentfield, Indian Valley, and online students.
+          </p>
+        </div>
+
+        <div class="pathway-tabs" role="tablist" aria-label="Student pathways">
+          <button type="button" role="tab" id="tab-apply" class="pathway-tab is-active" aria-selected="true" aria-controls="panel-pathway" data-pathway="apply">
+            <span class="pathway-num" aria-hidden="true">01</span>
+            <span class="pathway-label" data-i18n="pathApply">Apply for Admission</span>
+          </button>
+          <button type="button" role="tab" id="tab-aid" class="pathway-tab" aria-selected="false" aria-controls="panel-pathway" data-pathway="aid">
+            <span class="pathway-num" aria-hidden="true">02</span>
+            <span class="pathway-label" data-i18n="pathAid">Financial Aid &amp; Promise</span>
+          </button>
+          <button type="button" role="tab" id="tab-schedule" class="pathway-tab" aria-selected="false" aria-controls="panel-pathway" data-pathway="schedule">
+            <span class="pathway-num" aria-hidden="true">03</span>
+            <span class="pathway-label" data-i18n="pathSchedule">Class Schedule</span>
+          </button>
+          <button type="button" role="tab" id="tab-counseling" class="pathway-tab" aria-selected="false" aria-controls="panel-pathway" data-pathway="counseling">
+            <span class="pathway-num" aria-hidden="true">04</span>
+            <span class="pathway-label" data-i18n="pathCounseling">Academic Counseling</span>
+          </button>
+        </div>
+
+        <div id="panel-pathway" class="pathway-panel" role="tabpanel" aria-labelledby="tab-apply" tabindex="0">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Academic Programs & Degrees Finder -->
+    <section id="programs" class="section" aria-labelledby="programs-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="programsKicker">ACADEMICS &amp; CAREER EDUCATION</p>
+          <h2 id="programs-heading" data-i18n="programsHeading">Academic Programs &amp; Degrees Finder</h2>
+          <p class="section-intro" data-i18n="programsIntro">
+            Filter College of Marin programs by award type, campus location, or keyword. Select any program to inspect units, transfer pathways, and career outcomes.
+          </p>
+        </div>
+
+        <div class="finder-controls" role="search" aria-label="Filter academic programs">
+          <div class="finder-row">
+            <div class="search-field">
+              <label for="program-search" data-i18n="searchLabel">Search programs, careers, or departments</label>
+              <input type="search" id="program-search" placeholder="e.g., Nursing, Computer Science, Automotive, ESL..." autocomplete="off" />
+            </div>
+            <div class="select-field">
+              <label for="campus-filter" data-i18n="campusFilterLabel">Campus / Modality</label>
+              <select id="campus-filter">
+                <option value="all" data-i18n="optAllCampuses">All Campuses &amp; Online</option>
+                <option value="Kentfield">Kentfield Campus</option>
+                <option value="Indian Valley">Indian Valley Campus (Novato)</option>
+                <option value="Online">Online / Hybrid</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <div class="filter-pills" role="group" aria-label="Filter by award type">
+              <button type="button" class="filter-pill is-active" data-category="all" aria-pressed="true" data-i18n="catAll">All Programs</button>
+              <button type="button" class="filter-pill" data-category="Transfer Degrees" aria-pressed="false" data-i18n="catTransfer">Transfer Degrees (AA-T / AS-T)</button>
+              <button type="button" class="filter-pill" data-category="Career Education" aria-pressed="false" data-i18n="catCareer">Career Education</button>
+              <button type="button" class="filter-pill" data-category="Certificates" aria-pressed="false" data-i18n="catCert">Certificates</button>
+              <button type="button" class="filter-pill" data-category="Noncredit & ESL" aria-pressed="false" data-i18n="catEsl">Noncredit &amp; ESL</button>
+            </div>
+            <button type="button" id="reset-program-filters" class="btn-link" data-i18n="resetFilters">Reset filters</button>
+          </div>
+        </div>
+
+        <p id="program-count" class="results-meta" aria-live="polite"></p>
+        <div id="program-grid" class="program-grid"></div>
+      </div>
+    </section>
+
+    <!-- Two Campuses Section -->
+    <section id="campuses" class="section section-surface" aria-labelledby="campuses-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="campusesKicker">LOCATIONS &amp; STUDENT SERVICES</p>
+          <h2 id="campuses-heading" data-i18n="campusesHeading">Kentfield &amp; Indian Valley Campuses</h2>
+          <p class="section-intro" data-i18n="campusesIntro">
+            Serving all of Marin County with two scenic campuses and flexible online instruction, supported by Student Accessibility Services (SAS) and bilingual enrollment teams.
+          </p>
+        </div>
+
+        <div class="campus-grid">
+          <article class="campus-card">
+            <div class="campus-card-top">
+              <span class="campus-tag" data-i18n="mainCampusTag">Main Campus</span>
+              <h3>Kentfield Campus</h3>
+              <p class="campus-addr">835 College Avenue, Kentfield, CA 94904</p>
+            </div>
+            <p data-i18n="kentfieldDesc">
+              Nestled near Mount Tamalpais along Corte Madera Creek, Kentfield is home to our Academic Center, Performing Arts, Science &amp; Mathematics, Registered Nursing, Fusselman Hall, and the Learning Resources Center.
+            </p>
+            <dl class="campus-facts">
+              <div><dt data-i18n="lblPhone">Main Line</dt><dd>(415) 457-8811</dd></div>
+              <div><dt data-i18n="lblHours">Enrollment Services</dt><dd>Mon–Thu 8:30 AM – 4:30 PM · Fri 8:30 AM – 12:00 PM</dd></div>
+              <div><dt data-i18n="lblTransit">Transit</dt><dd>Marin Transit Routes 22 &amp; 122 · Accessible parking Lots 1–12</dd></div>
+            </dl>
+          </article>
+
+          <article class="campus-card">
+            <div class="campus-card-top">
+              <span class="campus-tag campus-tag-ivc" data-i18n="branchCampusTag">North Marin Campus</span>
+              <h3>Indian Valley Campus (IVC)</h3>
+              <p class="campus-addr">1800 Ignacio Boulevard, Novato, CA 94949</p>
+            </div>
+            <p data-i18n="ivcDesc">
+              Set on 333 acres of coastal oak woodland in Novato, Indian Valley Campus anchors Career &amp; Technical Education, Automotive Technology, Allied Health, the COM Organic Farm, Community Education, and the Miwok Aquatic &amp; Fitness Center.
+            </p>
+            <dl class="campus-facts">
+              <div><dt data-i18n="lblPhone">Main Line</dt><dd>(415) 457-8811</dd></div>
+              <div><dt data-i18n="lblHours">Student Services</dt><dd>Mon–Thu 8:30 AM – 4:30 PM (Building 27)</dd></div>
+              <div><dt data-i18n="lblTransit">Transit</dt><dd>Marin Transit Route 51 · SMART Novato San Marin connection</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Campus Events & Academic Calendar -->
+    <section id="calendar" class="section" aria-labelledby="calendar-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="calendarKicker">ACADEMIC CALENDAR &amp; CAMPUS LIFE</p>
+          <h2 id="calendar-heading" data-i18n="calendarHeading">Upcoming Dates &amp; Campus Events</h2>
+          <p class="section-intro" data-i18n="calendarIntro">
+            Filter key 2027 academic deadlines, financial aid workshops, and community events. Save dates to your personal checklist for quick reference.
+          </p>
+        </div>
+
+        <div class="calendar-controls">
+          <div class="filter-pills" role="group" aria-label="Filter calendar by event category">
+            <button type="button" class="cal-pill is-active" data-event-cat="all" aria-pressed="true" data-i18n="evAll">All Dates</button>
+            <button type="button" class="cal-pill" data-event-cat="Academic Deadlines" aria-pressed="false" data-i18n="evDeadlines">Academic Deadlines</button>
+            <button type="button" class="cal-pill" data-event-cat="Admissions & Aid" aria-pressed="false" data-i18n="evAid">Admissions &amp; Aid</button>
+            <button type="button" class="cal-pill" data-event-cat="Campus Events" aria-pressed="false" data-i18n="evCampus">Campus Events</button>
+            <button type="button" class="cal-pill" data-event-cat="Community & Arts" aria-pressed="false" data-i18n="evArts">Community &amp; Arts</button>
+          </div>
+          <div class="saved-badge" aria-live="polite" id="saved-events-status">Saved dates: 0</div>
+        </div>
+
+        <div id="event-list" class="event-list"></div>
+      </div>
+    </section>
+
+    <!-- Accessible Information Request Form -->
+    <section id="request-info" class="section section-tint" aria-labelledby="info-heading">
+      <div class="container info-grid">
+        <div class="info-copy">
+          <p class="section-kicker" data-i18n="infoKicker">CONNECT WITH COLLEGE OF MARIN</p>
+          <h2 id="info-heading" data-i18n="infoHeading">Request Program &amp; Admissions Information</h2>
+          <p data-i18n="infoLead">
+            Have questions about UC/CSU transfer pathways, Career Education certificates, noncredit ESL classes, or the College of Marin Promise? Send an inquiry to connect with an Outreach &amp; Enrollment specialist.
+          </p>
+          <ul class="trust-list">
+            <li data-i18n="trust1">Dedicated bilingual (English &amp; Español) outreach staff</li>
+            <li data-i18n="trust2">Student Accessibility Services (SAS) accommodations available</li>
+            <li data-i18n="trust3">Free tuition eligibility review via California College Promise Grant</li>
+          </ul>
+          <p class="form-proto-note" data-i18n="formProtoNote">
+            <strong>Prototype Notice:</strong> This form demonstrates accessible WCAG 2.1 AA client-side validation and confirmation flow. No personal data is transmitted externally.
+          </p>
+        </div>
+
+        <form id="info-form" class="info-form" novalidate aria-describedby="form-help">
+          <p id="form-help" class="form-help" data-i18n="formRequiredNote">Fields marked with an asterisk (*) are required.</p>
+          <div id="form-error-summary" class="form-alert form-alert-error" role="alert" hidden></div>
+          <div id="form-success" class="form-alert form-alert-success" role="status" aria-live="polite" hidden></div>
+
+          <div class="form-field">
+            <label for="req-name"><span data-i18n="fldName">Full Name</span> <span aria-hidden="true">*</span></label>
+            <input type="text" id="req-name" name="name" required autocomplete="name" aria-required="true" />
+          </div>
+
+          <div class="form-field">
+            <label for="req-email"><span data-i18n="fldEmail">Email Address</span> <span aria-hidden="true">*</span></label>
+            <input type="email" id="req-email" name="email" required autocomplete="email" aria-required="true" />
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="req-type"><span data-i18n="fldType">Student Pathway</span> <span aria-hidden="true">*</span></label>
+              <select id="req-type" name="studentType" required aria-required="true">
+                <option value="">Select one...</option>
+                <option value="Prospective Credit Student">Prospective Credit Student</option>
+                <option value="UC / CSU Transfer">UC / CSU Transfer</option>
+                <option value="High School / Dual Enrollment">High School / Dual Enrollment</option>
+                <option value="Career Education / Returning Adult">Career Education / Returning Adult</option>
+                <option value="Noncredit ESL / Community Ed">Noncredit ESL / Community Education</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="req-campus" data-i18n="fldCampus">Preferred Campus</label>
+              <select id="req-campus" name="campus">
+                <option value="Kentfield Campus">Kentfield Campus</option>
+                <option value="Indian Valley Campus (Novato)">Indian Valley Campus (Novato)</option>
+                <option value="Online / Hybrid">Online / Hybrid</option>
+                <option value="Not sure yet">Not sure yet</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="req-program" data-i18n="fldProgram">Program of Interest (optional)</label>
+            <input type="text" id="req-program" name="program" placeholder="e.g., Registered Nursing (AS), Computer Science (AS-T)" />
+          </div>
+
+          <div class="form-field">
+            <label for="req-notes" data-i18n="fldNotes">Questions or Academic Goals (optional)</label>
+            <textarea id="req-notes" name="notes" rows="3" placeholder="Tell us how we can help you get started..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" data-i18n="btnSubmit">Submit Information Request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Accessible Program Detail Modal -->
+  <dialog id="program-dialog" class="program-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <p id="dialog-award" class="dialog-award"></p>
+          <h2 id="dialog-title"></h2>
+        </div>
+        <button type="button" id="dialog-close" class="dialog-close" aria-label="Close program details">&times;</button>
+      </div>
+      <p id="dialog-summary" class="dialog-summary"></p>
+      <dl class="dialog-meta" id="dialog-meta"></dl>
+      <div class="dialog-actions">
+        <button type="button" id="dialog-inquire" class="btn btn-primary">Request Info About This Program</button>
+        <button type="button" id="dialog-close-2" class="btn btn-secondary">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">College of Marin — Concept Prototype</p>
+        <p class="footer-desc" data-i18n="footerDesc">
+          Kentfield Campus: 835 College Ave, Kentfield, CA 94904 · Indian Valley Campus: 1800 Ignacio Blvd, Novato, CA 94949.
+        </p>
+      </div>
+      <div>
+        <h3 data-i18n="footerAccTitle">Accessibility &amp; Compliance</h3>
+        <p class="footer-desc" data-i18n="footerAccDesc">
+          Built to WCAG 2.1 Level AA and DOJ Title II standards: semantic landmarks, keyboard-only navigation, verified contrast ratios, and bilingual EN/ES support.
+        </p>
+      </div>
+      <div>
+        <h3 data-i18n="footerProtoTitle">Prepared by DynamicDuo LLC</h3>
+        <p class="footer-desc">
+          Illustrative prototype for Marin Community College District RFP <code>MCCD27-DWPS-02</code>.
+          <br />
+          <a href="https://dynamicduo.io" target="_blank" rel="noopener noreferrer">dynamicduo.io</a> ·
+          <a href="https://dynamicduo.io/demos" target="_blank" rel="noopener noreferrer">Browse All Public-Sector Demos</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
