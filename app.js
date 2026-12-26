@@ -5,6 +5,7 @@ const I18N = {
     skip: "Skip to main content",
     protoBadge: "CONCEPT PROTOTYPE",
     protoText: "Illustrative redesign concept prepared by DynamicDuo LLC for RFP MCCD27-DWPS-02 — not the official College of Marin website.",
+    protoTextShort: "Concept by DynamicDuo LLC — not the official site.",
     brandSub: "Marin Community College District · Est. 1926",
     menuLabel: "Toggle navigation menu",
     menuText: "Menu",
@@ -91,6 +92,7 @@ const I18N = {
     skip: "Saltar al contenido principal",
     protoBadge: "PROTOTIPO CONCEPTUAL",
     protoText: "Concepto ilustrativo preparado por DynamicDuo LLC para la RFP MCCD27-DWPS-02 — no es el sitio oficial de College of Marin.",
+    protoTextShort: "Concepto de DynamicDuo LLC — no es el sitio oficial.",
     brandSub: "Distrito de Colegio Comunitario de Marin · Est. 1926",
     menuLabel: "Abrir o cerrar menú de navegación",
     menuText: "Menú",
@@ -619,6 +621,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const expanded = navToggle.getAttribute("aria-expanded") === "true";
     navToggle.setAttribute("aria-expanded", String(!expanded));
     primaryNav.classList.toggle("is-open", !expanded);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && navToggle.getAttribute("aria-expanded") === "true") {
+      navToggle.setAttribute("aria-expanded", "false");
+      primaryNav.classList.remove("is-open");
+      navToggle.focus();
+    }
   });
   primaryNav.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {

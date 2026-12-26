@@ -14,14 +14,15 @@
   <a class="skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
 
   <!-- Prototype Disclosure & Utility Bar -->
-  <div class="prototype-bar" role="region" aria-label="Prototype notice and language selector">
+  <div class="prototype-bar" role="region" aria-label="Prototype notice">
     <div class="container prototype-bar-inner">
       <p class="prototype-notice">
         <span class="proto-badge" data-i18n="protoBadge">CONCEPT PROTOTYPE</span>
-        <span data-i18n="protoText">Illustrative redesign concept prepared by DynamicDuo LLC for RFP MCCD27-DWPS-02 — not the official College of Marin website.</span>
+        <span class="proto-text-full" data-i18n="protoText">Illustrative redesign concept prepared by DynamicDuo LLC for RFP MCCD27-DWPS-02 — not the official College of Marin website.</span>
+        <span class="proto-text-short" data-i18n="protoTextShort">Concept by DynamicDuo LLC — not the official site.</span>
       </p>
-      <div class="utility-controls">
-        <div class="lang-toggle" role="group" aria-label="Language toggle">
+      <div class="utility-controls lang-toggle-bar">
+        <div class="lang-toggle lang-toggle-on-dark" role="group" aria-label="Language toggle">
           <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">English</button>
           <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">Español</button>
         </div>
@@ -46,11 +47,21 @@
         </span>
       </a>
 
-      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" id="nav-toggle-btn">
-        <span class="sr-only" data-i18n="menuLabel">Toggle navigation menu</span>
-        <span aria-hidden="true" class="nav-toggle-icon"></span>
-        <span class="nav-toggle-text" data-i18n="menuText">Menu</span>
-      </button>
+      <div class="header-actions">
+        <div class="lang-toggle lang-toggle-header" role="group" aria-label="Language toggle">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">
+            <span class="lang-full">English</span><span class="lang-short">EN</span>
+          </button>
+          <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">
+            <span class="lang-full">Español</span><span class="lang-short">ES</span>
+          </button>
+        </div>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" id="nav-toggle-btn">
+          <span class="sr-only" data-i18n="menuLabel">Toggle navigation menu</span>
+          <span aria-hidden="true" class="nav-toggle-icon"></span>
+          <span class="nav-toggle-text" data-i18n="menuText">Menu</span>
+        </button>
+      </div>
 
       <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
         <ul>
