@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>College of Marin — Redesign Concept Prototype | Marin Community College District</title>
   <meta name="description" content="Illustrative WCAG 2.1 AA website redesign concept prototype for Marin Community College District (College of Marin), prepared by DynamicDuo LLC for RFP MCCD27-DWPS-02." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#1B4332" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="College of Marin — Website Redesign Concept Prototype" />
+  <meta property="og:description" content="Illustrative WCAG 2.1 AA website redesign concept for College of Marin, prepared by DynamicDuo LLC." />
+  <meta property="og:url" content="https://ryankramer.github.io/college-of-marin-demo/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="canonical" href="https://ryankramer.github.io/college-of-marin-demo/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=optional" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 <script defer src="https://dynamicduo.io/demo-tracker.js" data-demo="college-of-marin-demo" data-ga="G-Z9Q2L8X9FH"></script>
 </head>
@@ -22,6 +30,12 @@
         <span class="proto-text-full" data-i18n="protoText">Illustrative redesign concept prepared by DynamicDuo LLC for RFP MCCD27-DWPS-02 — not the official College of Marin website.</span>
         <span class="proto-text-short" data-i18n="protoTextShort">Concept by DynamicDuo LLC — not the official site.</span>
       </p>
+      <nav class="utility-links" aria-label="Quick links" data-i18n-aria="quickLinksLabel">
+        <a href="https://www1.marin.edu/apply" target="_blank" rel="noopener noreferrer" data-i18n="qlApply">Apply</a>
+        <a href="https://mycom.marin.edu/" target="_blank" rel="noopener noreferrer">MyCOM</a>
+        <a href="https://netapps.marin.edu/Apps/Directory/ScheduleSearch.aspx" target="_blank" rel="noopener noreferrer" data-i18n="qlSchedule">Class Schedule</a>
+        <a href="https://es.marin.edu/financial-aid" target="_blank" rel="noopener noreferrer" data-i18n="qlAid">Financial Aid</a>
+      </nav>
       <div class="utility-controls lang-toggle-bar">
         <div class="lang-toggle lang-toggle-on-dark" role="group" aria-label="Language toggle">
           <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">English</button>
@@ -34,7 +48,7 @@
   <!-- Site Header -->
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="College of Marin Concept Home">
+      <a href="#top" class="brand">
         <span class="brand-seal" aria-hidden="true">
           <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
             <rect width="40" height="40" rx="8" fill="#1B4332"/>
@@ -62,17 +76,42 @@
           <span aria-hidden="true" class="nav-toggle-icon"></span>
           <span class="nav-toggle-text" data-i18n="menuText">Menu</span>
         </button>
+        <button type="button" class="search-toggle" id="search-toggle" aria-expanded="false" aria-controls="site-search-panel">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <span class="sr-only" data-i18n="searchToggle">Search this site</span>
+        </button>
       </div>
 
       <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
         <ul>
           <li><a href="#pathways" data-i18n="navPathways">Student Pathways</a></li>
           <li><a href="#programs" data-i18n="navPrograms">Programs &amp; Degrees</a></li>
+          <li><a href="#services" data-i18n="navServices">Student Services</a></li>
           <li><a href="#campuses" data-i18n="navCampuses">Campuses</a></li>
           <li><a href="#calendar" data-i18n="navCalendar">Events &amp; Calendar</a></li>
+          <li><a href="#news" data-i18n="navNews">News</a></li>
+          <li class="nav-mobile-links">
+            <a href="https://www1.marin.edu/apply" target="_blank" rel="noopener noreferrer" data-i18n="qlApplyLong">Apply for Admission</a>
+            <a href="https://mycom.marin.edu/" target="_blank" rel="noopener noreferrer">MyCOM</a>
+            <a href="https://netapps.marin.edu/Apps/Directory/ScheduleSearch.aspx" target="_blank" rel="noopener noreferrer" data-i18n="qlScheduleLong">Class Schedule Online</a>
+          </li>
           <li><a href="#request-info" class="nav-cta" data-i18n="navApply">Request Info</a></li>
         </ul>
       </nav>
+    </div>
+    <div id="site-search-panel" class="site-search-panel" hidden>
+      <div class="container">
+        <form id="site-search-form" class="site-search-form" role="search" aria-label="Search the College of Marin concept site">
+          <label for="site-search-input" data-i18n="siteSearchLabel">Search programs, services, dates, and pages</label>
+          <div class="site-search-row">
+            <input type="search" id="site-search-input" autocomplete="off" placeholder="e.g., nursing, FAFSA, tutoring, commencement" />
+            <button type="submit" class="btn btn-primary" data-i18n="siteSearchBtn">Search</button>
+            <button type="button" class="btn btn-secondary" id="site-search-close" data-i18n="siteSearchClose">Close</button>
+          </div>
+        </form>
+        <p id="site-search-status" class="results-meta" aria-live="polite"></p>
+        <ul id="site-search-results" class="site-search-results"></ul>
+      </div>
     </div>
   </header>
 
@@ -88,12 +127,12 @@
           </p>
           <div class="hero-actions">
             <a href="#programs" class="btn btn-primary" data-i18n="heroCtaPrimary">Explore Programs &amp; Degrees</a>
-            <a href="#pathways" class="btn btn-secondary" data-i18n="heroCtaSecondary">Start Your Application</a>
+            <a href="#pathways" class="btn btn-secondary" data-pathway-jump="apply" data-i18n="heroCtaSecondary">How to Apply</a>
           </div>
           <dl class="hero-stats" aria-label="College of Marin key facts">
             <div>
               <dt data-i18n="stat1Label">Credit Students</dt>
-              <dd>7,100+</dd>
+              <dd>7,500+</dd>
             </div>
             <div>
               <dt data-i18n="stat2Label">Degrees &amp; Certificates</dt>
@@ -101,7 +140,7 @@
             </div>
             <div>
               <dt data-i18n="stat3Label">Campuses</dt>
-              <dd data-i18n="stat3Val">Kentfield &amp; Novato</dd>
+              <dd data-i18n="stat3Val">Kentfield &amp; Indian Valley</dd>
             </div>
             <div>
               <dt data-i18n="stat4Label">CA Resident Tuition</dt>
@@ -145,15 +184,17 @@
               <rect x="228" y="196" width="24" height="12" fill="#8C5319"/>
             </svg>
             <div class="campus-art-body">
-              <h2 data-i18n="artTitle">Two Campuses. One Unified Student Experience.</h2>
+              <h2 data-i18n="artTitle">Welcome to College of Marin</h2>
               <p data-i18n="artDesc">
-                This redesign unifies academic programs, enrollment checklists, bilingual resources, and campus calendars into one accessible WCAG 2.1 AA experience — replacing fragmented subdomain navigation.
+                Spring 2027 weekday classes begin Tuesday, January 19. Whether you are starting college, transferring to a UC or CSU, or learning new career skills, here is where to begin.
               </p>
-              <ul class="art-highlights">
-                <li data-i18n="artItem1">WCAG 2.1 AA &amp; DOJ Title II compliant by design</li>
-                <li data-i18n="artItem2">Bilingual English / Español pathways for Marin families</li>
-                <li data-i18n="artItem3">Department-friendly Drupal 10/11 editorial workflows</li>
+              <ul class="quick-start-list">
+                <li><a href="https://www1.marin.edu/apply" target="_blank" rel="noopener noreferrer" data-i18n="qsApply">Apply for admission (free, online)</a></li>
+                <li><a href="#pathways" data-pathway-jump="aid" data-i18n="qsAid">See financial aid and fee waiver options</a></li>
+                <li><a href="https://netapps.marin.edu/Apps/Directory/ScheduleSearch.aspx" target="_blank" rel="noopener noreferrer" data-i18n="qsSchedule">Search the Spring 2027 class schedule</a></li>
+                <li><a href="#services" data-i18n="qsServices">Find tutoring, counseling, and student support</a></li>
               </ul>
+              <p class="art-source" data-i18n="artSource">Start date from the College of Marin Spring 2027 Important Dates.</p>
             </div>
           </div>
         </aside>
@@ -178,7 +219,7 @@
           </button>
           <button type="button" role="tab" id="tab-aid" class="pathway-tab" aria-selected="false" aria-controls="panel-pathway" data-pathway="aid">
             <span class="pathway-num" aria-hidden="true">02</span>
-            <span class="pathway-label" data-i18n="pathAid">Financial Aid &amp; Promise</span>
+            <span class="pathway-label" data-i18n="pathAid">Financial Aid &amp; Scholarships</span>
           </button>
           <button type="button" role="tab" id="tab-schedule" class="pathway-tab" aria-selected="false" aria-controls="panel-pathway" data-pathway="schedule">
             <span class="pathway-num" aria-hidden="true">03</span>
@@ -203,7 +244,7 @@
           <p class="section-kicker" data-i18n="programsKicker">ACADEMICS &amp; CAREER EDUCATION</p>
           <h2 id="programs-heading" data-i18n="programsHeading">Academic Programs &amp; Degrees Finder</h2>
           <p class="section-intro" data-i18n="programsIntro">
-            Filter College of Marin programs by award type, campus location, or keyword. Select any program to inspect units, transfer pathways, and career outcomes.
+            Filter College of Marin programs by award type, campus location, or keyword. Select any program to see its awards, campus, and official program page.
           </p>
         </div>
 
@@ -236,8 +277,26 @@
           </div>
         </div>
 
+        <p class="sample-note" data-i18n="programsSampleNote">Program names, awards, and campuses reflect College of Marin's published program list. Descriptions are illustrative concept copy.</p>
         <p id="program-count" class="results-meta" aria-live="polite"></p>
         <div id="program-grid" class="program-grid"></div>
+        <div class="show-more-wrap">
+          <button type="button" id="show-more-programs" class="btn btn-secondary" aria-controls="program-grid" hidden>Show all programs</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Student Services Directory -->
+    <section id="services" class="section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="servicesKicker">STUDENT SERVICES</p>
+          <h2 id="services-heading" data-i18n="servicesHeading">Support for Every Step of College</h2>
+          <p class="section-intro" data-i18n="servicesIntro">
+            Find the office that can help, from your first counseling appointment to transfer planning. Each link opens the official College of Marin page in a new tab.
+          </p>
+        </div>
+        <ul class="service-grid" id="service-grid"></ul>
       </div>
     </section>
 
@@ -263,9 +322,10 @@
               Nestled near Mount Tamalpais along Corte Madera Creek, Kentfield is home to our Academic Center, Performing Arts, Science &amp; Mathematics, Registered Nursing, Fusselman Hall, and the Learning Resources Center.
             </p>
             <dl class="campus-facts">
-              <div><dt data-i18n="lblPhone">Main Line</dt><dd>(415) 457-8811</dd></div>
-              <div><dt data-i18n="lblHours">Enrollment Services</dt><dd>Mon–Thu 8:30 AM – 4:30 PM · Fri 8:30 AM – 12:00 PM</dd></div>
-              <div><dt data-i18n="lblTransit">Transit</dt><dd>Marin Transit Routes 22 &amp; 122 · Accessible parking Lots 1–12</dd></div>
+              <div><dt data-i18n="lblPhone">Main Line</dt><dd><a href="tel:+14154578811">(415) 457-8811</a></dd></div>
+              <div><dt data-i18n="lblEsPhone">Enrollment Services Phone</dt><dd><a href="tel:+16282348822">(628) 234-8822</a></dd></div>
+              <div><dt data-i18n="lblHours">Enrollment Services (in person)</dt><dd data-i18n="kentfieldHours">Welcome Center, Mon–Thu 9 AM – 4 PM</dd></div>
+              <div><dt data-i18n="lblMap">Maps</dt><dd><a href="http://campuses.marin.edu/campus-maps" target="_blank" rel="noopener noreferrer" data-i18n="mapKentfield">Kentfield campus map</a></dd></div>
             </dl>
           </article>
 
@@ -279,9 +339,10 @@
               Set on 333 acres of coastal oak woodland in Novato, Indian Valley Campus anchors Career &amp; Technical Education, Automotive Technology, Allied Health, the COM Organic Farm, Community Education, and the Miwok Aquatic &amp; Fitness Center.
             </p>
             <dl class="campus-facts">
-              <div><dt data-i18n="lblPhone">Main Line</dt><dd>(415) 457-8811</dd></div>
-              <div><dt data-i18n="lblHours">Student Services</dt><dd>Mon–Thu 8:30 AM – 4:30 PM (Building 27)</dd></div>
-              <div><dt data-i18n="lblTransit">Transit</dt><dd>Marin Transit Route 51 · SMART Novato San Marin connection</dd></div>
+              <div><dt data-i18n="lblPhone">Main Line</dt><dd><a href="tel:+14158832211">(415) 883-2211</a></dd></div>
+              <div><dt data-i18n="lblEsPhone">Enrollment Services Phone</dt><dd><a href="tel:+16282348822">(628) 234-8822</a></dd></div>
+              <div><dt data-i18n="lblHoursIVC">Enrollment Services (in person)</dt><dd data-i18n="ivcHours">Building 27, Mon–Wed 9 AM – 4 PM</dd></div>
+              <div><dt data-i18n="lblMap">Maps</dt><dd><a href="http://campuses.marin.edu/campus-maps#ivc" target="_blank" rel="noopener noreferrer" data-i18n="mapIVC">Indian Valley campus map</a></dd></div>
             </dl>
           </article>
         </div>
@@ -310,7 +371,39 @@
           <div class="saved-badge" aria-live="polite" id="saved-events-status">Saved dates: 0</div>
         </div>
 
+        <p class="sample-note" data-i18n="calendarNote">Academic dates come from College of Marin's published Spring 2027 Important Dates and 2026–2027 Academic Calendar. Items marked “Sample event” are illustrative placeholders for this concept.</p>
         <div id="event-list" class="event-list"></div>
+        <p class="section-more"><a href="https://www1.marin.edu/events" target="_blank" rel="noopener noreferrer" data-i18n="allEvents">See all events on marin.edu</a> · <a href="https://www1.marin.edu/important-dates" target="_blank" rel="noopener noreferrer" data-i18n="allDates">Spring 2027 important dates</a></p>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" class="section section-surface" aria-labelledby="news-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker" data-i18n="newsKicker">NEWS &amp; STORIES</p>
+          <h2 id="news-heading" data-i18n="newsHeading">College of Marin News</h2>
+          <p class="section-intro" data-i18n="newsIntro">Stories published on marin.edu.</p>
+        </div>
+        <ul class="news-grid">
+          <li class="news-card">
+            <p class="news-date"><time datetime="2026-09-24">September 24, 2026</time></p>
+            <h3><a href="https://marin.edu/news/ideation-challenge-20" target="_blank" rel="noopener noreferrer">Ideation Challenge 2.0: Reimagine the Heart of Campus</a></h3>
+          </li>
+          <li class="news-card">
+            <p class="news-date"><time datetime="2026-05-19">May 19, 2026</time></p>
+            <h3><a href="https://marin.edu/news/com-celebrates-99th-class-graduates-and-transfer-students" target="_blank" rel="noopener noreferrer">COM Celebrates 99th Class of Graduates and Transfer Students</a></h3>
+          </li>
+          <li class="news-card">
+            <p class="news-date"><time datetime="2026-04-29">April 29, 2026</time></p>
+            <h3><a href="https://marin.edu/news/college-marin-celebrates-100-years-centennial-showcase" target="_blank" rel="noopener noreferrer">College of Marin Celebrates 100 Years with Centennial Showcase</a></h3>
+          </li>
+          <li class="news-card">
+            <p class="news-date"><time datetime="2026-10-01">October 1, 2026</time></p>
+            <h3><a href="https://marin.edu/news/annual-security-report-2026" target="_blank" rel="noopener noreferrer">Annual Security Report 2026</a></h3>
+          </li>
+        </ul>
+        <p class="section-more"><a href="https://marin.edu/news" target="_blank" rel="noopener noreferrer" data-i18n="allNews">See all news on marin.edu</a></p>
       </div>
     </section>
 
@@ -321,7 +414,7 @@
           <p class="section-kicker" data-i18n="infoKicker">CONNECT WITH COLLEGE OF MARIN</p>
           <h2 id="info-heading" data-i18n="infoHeading">Request Program &amp; Admissions Information</h2>
           <p data-i18n="infoLead">
-            Have questions about UC/CSU transfer pathways, Career Education certificates, noncredit ESL classes, or the College of Marin Promise? Send an inquiry to connect with an Outreach &amp; Enrollment specialist.
+            Have questions about UC/CSU transfer pathways, Career Education certificates, noncredit ESL classes, or financial aid? Send an inquiry to connect with an Outreach &amp; Enrollment specialist.
           </p>
           <ul class="trust-list">
             <li data-i18n="trust1">Dedicated bilingual (English &amp; Español) outreach staff</li>
@@ -335,7 +428,7 @@
 
         <form id="info-form" class="info-form" novalidate aria-describedby="form-help">
           <p id="form-help" class="form-help" data-i18n="formRequiredNote">Fields marked with an asterisk (*) are required.</p>
-          <div id="form-error-summary" class="form-alert form-alert-error" role="alert" hidden></div>
+          <div id="form-error-summary" class="form-alert form-alert-error" role="alert" tabindex="-1" hidden></div>
           <div id="form-success" class="form-alert form-alert-success" role="status" aria-live="polite" hidden></div>
 
           <div class="form-field">
@@ -373,7 +466,7 @@
 
           <div class="form-field">
             <label for="req-program" data-i18n="fldProgram">Program of Interest (optional)</label>
-            <input type="text" id="req-program" name="program" placeholder="e.g., Registered Nursing (AS), Computer Science (AS-T)" />
+            <input type="text" id="req-program" name="program" placeholder="e.g., Registered Nursing (AS), Psychology (AA-T)" />
           </div>
 
           <div class="form-field">
@@ -411,14 +504,30 @@
       <div>
         <p class="footer-brand">College of Marin — Concept Prototype</p>
         <p class="footer-desc" data-i18n="footerDesc">
-          Kentfield Campus: 835 College Ave, Kentfield, CA 94904 · Indian Valley Campus: 1800 Ignacio Blvd, Novato, CA 94949.
+          Kentfield Campus: 835 College Ave, Kentfield, CA 94904 · (415) 457-8811<br />
+          Indian Valley Campus: 1800 Ignacio Blvd, Novato, CA 94949 · (415) 883-2211
         </p>
+      </div>
+      <div>
+        <h3 data-i18n="footerLinksTitle">Popular Links</h3>
+        <ul class="footer-links">
+          <li><a href="https://www1.marin.edu/apply" target="_blank" rel="noopener noreferrer" data-i18n="qlApplyLong">Apply for Admission</a></li>
+          <li><a href="https://mycom.marin.edu/" target="_blank" rel="noopener noreferrer">MyCOM Student Portal</a></li>
+          <li><a href="https://netapps.marin.edu/Apps/Directory/ScheduleSearch.aspx" target="_blank" rel="noopener noreferrer" data-i18n="qlScheduleLong">Class Schedule Online</a></li>
+          <li><a href="https://es.marin.edu/financial-aid" target="_blank" rel="noopener noreferrer" data-i18n="qlAid">Financial Aid</a></li>
+          <li><a href="https://www1.marin.edu/events/academic-calendar" target="_blank" rel="noopener noreferrer" data-i18n="footerCalendar">Academic Calendar</a></li>
+          <li><a href="https://netapps.marin.edu/Apps/Directory/EmployeeSearch.aspx" target="_blank" rel="noopener noreferrer" data-i18n="footerDirectory">Employee Directory</a></li>
+        </ul>
       </div>
       <div>
         <h3 data-i18n="footerAccTitle">Accessibility &amp; Compliance</h3>
         <p class="footer-desc" data-i18n="footerAccDesc">
-          Built to WCAG 2.1 Level AA and DOJ Title II standards: semantic landmarks, keyboard-only navigation, verified contrast ratios, and bilingual EN/ES support.
+          Designed to WCAG 2.1 Level AA and DOJ Title II standards: semantic landmarks, keyboard navigation, checked contrast ratios, and bilingual EN/ES support.
         </p>
+        <ul class="footer-links">
+          <li><a href="https://www1.marin.edu/ada-accessibility" target="_blank" rel="noopener noreferrer" data-i18n="footerAda">ADA Accessibility</a></li>
+          <li><a href="https://policies.marin.edu/discrimination-harassment" target="_blank" rel="noopener noreferrer" data-i18n="footerTitleIX">Discrimination, Harassment &amp; Title IX</a></li>
+        </ul>
       </div>
       <div>
         <h3 data-i18n="footerProtoTitle">Prepared by DynamicDuo LLC</h3>
